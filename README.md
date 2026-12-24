@@ -1,7 +1,6 @@
-# Abhishek Karn: personal website
+# Abhishek Karn: personal website (karnabhishek.com.np)
 
-The whole site is in `index.html`.
-
-- **Photo:** upload your picture to the same folder, named exactly `photo.jpg`.
-- **Google Scholar:** in `index.html`, find `const scholar=''` and paste your profile link between the quotes.
-- **Publishing:** in a public repository named `yourusername.github.io`, GitHub Pages serves this site at `https://yourusername.github.io`.
+- `index.html` is the whole site.
+- `photo.jpg` is the portrait.
+- Field photos: upload them beside `index.html` as `field1.jpg` to `field8.jpg`. Add captions in `CAPTIONS` inside `index.html`.
+- Keep `CNAME`, the `google...html` verification file and `assets/favicon.png`.
